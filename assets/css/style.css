@@ -1,0 +1,36 @@
+ .box{
+        height: 50vh;
+        width: 30%;
+        /* background-color: sandybrown; */
+        background-image: url(../media/OIP.jpeg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        transition: all 2s ease-in;
+    }
+     .box:hover{
+        height: 30vh;
+        width: 30%;
+        /* background-color: rgb(14, 223, 83); */
+        background-image: url(../media/OIP\ \(2\).jpeg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+.container{
+
+height: 20vh;
+width: 20%;
+background-color: rgb(14, 223, 83);
+border-radius: 10px;
+transition: all 2s ease-in-out;
+
+}
+.child:hover{
+height:30vh ;
+width: 50%;
+background-color: slategray;
+
+
+}
